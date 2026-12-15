@@ -171,7 +171,7 @@ details[open] summary::before{content:"－ "}
   <div class="row" style="justify-content:space-between"><b id="wgText" style="flex:none"></b><span class="small" id="wgRest" style="flex:none"></span></div>
   <div class="gbar" id="wgBar"><i style="width:0"></i></div>
   <div class="memohead" style="margin-top:6px"><h2>今月の目標</h2><img class="mio" src="img/note.webp" alt=""></div>
-  <input id="monthGoal" placeholder="線形代数3章まで" maxlength="30">
+  <input id="monthGoal" placeholder="数学の教科書を3章まで" maxlength="30">
 </section>
 <section>
   <h2>澪への報告</h2>
@@ -315,9 +315,9 @@ const pick=a=>a[Math.floor(Math.random()*a.length)];
 const SCI=['#3f4f9e','#6b8fd0','#4f9aa6','#7d73c4','#94b2e0','#3e7f86'];
 const HUM=['#c99147','#c9668f','#ddb062','#a8705a','#e3a0b4','#9c8450'];
 
-const DEF={v:1,settings:{name:'チヌくん',quota:180,weekGoal:15,monthGoal:'',subjects:[
- {id:'s1',name:'線形代数',color:SCI[0],cat:'sci'},{id:'s2',name:'Python',color:SCI[1],cat:'sci'},{id:'s3',name:'海洋学',color:SCI[2],cat:'sci'},
- {id:'s4',name:'英語',color:HUM[0],cat:'hum'},{id:'s5',name:'政治学',color:HUM[1],cat:'hum'}],
+const DEF={v:1,settings:{name:'あなた',quota:180,weekGoal:15,monthGoal:'',subjects:[
+ {id:'s1',name:'数学',color:SCI[0],cat:'sci'},{id:'s2',name:'物理',color:SCI[1],cat:'sci'},{id:'s3',name:'プログラミング',color:SCI[2],cat:'sci'},
+ {id:'s4',name:'英語',color:HUM[0],cat:'hum'},{id:'s5',name:'経済学',color:HUM[1],cat:'hum'}],
  cdMin:25,brkMin:5},sessions:[],days:{},books:[],reports:{},archive:{},timer:{mode:'sw',running:false,start:0,acc:0,rem:WORK,dur:WORK,end:0,phase:'work',subj:'s1'},flags:{}};
 const clone=o=>JSON.parse(JSON.stringify(o));
 let S=null;try{S=JSON.parse(localStorage.getItem(K))}catch(e){}
